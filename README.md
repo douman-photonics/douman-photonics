@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello, I'm Douman
 
-<!--
-**douman-photonics/douman-photonics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### PhD Student in Photonics | University of Tabriz
 
-Here are some ideas to get you started:
+I am a PhD student in Photonics with research interests in computational photonics, theoretical physics, and numerical modeling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Research Interests
+- Photonic Crystals
+- Nonlinear Optics
+- Excitonic Physics
+- Two-Dimensional Materials (TMDCs)
+- Optical Sensors
+
+### Scientific Computing
+- MATLAB
+- Python
+- Numerical Simulation
+- Scientific Data Visualization
+
+### Research Projects
+This GitHub profile showcases my scientific programming projects, numerical simulations, and computational research in photonics and related fields.
+
+### Research & Academic Development
+Interested in theoretical and computational approaches to photonics, light–matter interactions, and advanced optical materials.
