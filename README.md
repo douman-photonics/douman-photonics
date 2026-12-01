@@ -22,7 +22,15 @@ I work on theoretical and computational aspects of photonics, with an interest i
 
 ## Selected Projects
 
-*Research codes and reproducible computational projects will be added here as they become ready for public release.*
+## Selected Projects
+
+- **[MoS2 Exciton Simulation](https://github.com/douman-photonics/MoS2-Exciton-Simulation)** — Numerical solution of the radial Schrödinger equation with Rytova–Keldysh potential and convergence analysis.
+- **[Photonic Crystal PWE](https://github.com/douman-photonics/Photonic-Crystal-PWE)** — Plane Wave Expansion method for 2D photonic crystal band structure and DOS.
+- **[Interlayer Interaction in TMDC](https://github.com/douman-photonics/Interlayer-Interaction-TMDC)** — Calculation of interlayer electron-hole interaction potentials in TMD heterostructures.
+- **[BBO Second Harmonic Generation](https://github.com/douman-photonics/BBO-Second-Harmonic-Generation)** — Type-I phase-matched SHG simulation in BBO crystal.
+- **[Maxwell's Equations: Plane Wave](https://github.com/douman-photonics/Maxwell-Planewave)** — Electromagnetic plane-wave propagation in free space.
+- **[Numerical Methods Toolbox](https://github.com/douman-photonics/numerical-methods-toolbox)** — MATLAB toolbox for root finding, integration, ODEs, and convergence analysis.
+- **[Snell's Law – Optical Refraction](https://github.com/douman-photonics/Snells-Law-Optical-Refraction)** — Fresnel coefficients, Brewster's angle, and total internal reflection.
 
 ## Research Approach
 
